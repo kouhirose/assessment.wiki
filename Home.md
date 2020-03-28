@@ -6,3 +6,6 @@ Welcome to the assessment wiki!
 ###制約事項
 chromeしか動作しないそうです。
 vivaldiで開いてるけど動いた
+
+### 診断結果
+[こちら](Results)
